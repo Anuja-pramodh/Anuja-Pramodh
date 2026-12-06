@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:58a6ff,50:a371f7,100:3fb950&height=140&section=header&animation=twinkling" width="100%" />
-
 <img src="./assets/hero-3d.svg" width="100%" alt="Anuja Pramodh — animated 3D banner" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=Full-stack+developer+in+the+making+%F0%9F%9A%80;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+React;Exploring+DevOps+%26+Cloud+%E2%98%81%EF%B8%8F;Call+me+Anu+%F0%9F%91%8B" alt="Typing SVG" /></a>
@@ -59,16 +57,13 @@ I'm an enthusiastic IT student passionate about technology, innovation, and buil
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Anuja-Pramodh&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anuja-Pramodh&layout=compact&theme=github_dark&hide_border=true" />
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" />
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" />
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Anuja-Pramodh&theme=github-dark-blue&hide_border=true" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Anuja-Pramodh&bg_color=0d1117&color=58a6ff&line=3fb950&point=58a6ff&area=true&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=Anuja-pramodh&theme=github-dark-blue&hide_border=true" />
 </div>
 
 ---

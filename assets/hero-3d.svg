@@ -99,7 +99,7 @@
       <div class="text">
         <div class="hi">Hello, World · I'm</div>
         <div class="name">Anuja Pramodh</div>
-        <div class="role">IT Student @ <b>CINEC Campus</b> · Sri Lanka 🇱🇰</div>
+        <div class="role">IT Student @ <b>CINEC Campus</b> · Sri Lanka</div>
         <div class="tags">
           <span class="tag">☕ Java</span>
           <span class="tag">🌱 Spring Boot</span>

@@ -1,12 +1,21 @@
-name: Generate 3D contribution graph
+name: Generate profile graphs
 
 on:
   schedule:
     - cron: "0 0 * * *"   # daily
   workflow_dispatch:       # run manually from the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/**"
+      - "README.md"
 
 permissions:
   contents: write
+
+concurrency:
+  group: profile-graphs
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -14,15 +23,23 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: yoshi389111/github-profile-3d-contrib@0.9.1
+      - name: 3D contribution graph
+        uses: yoshi389111/github-profile-3d-contrib@0.9.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
-      - name: Commit and push
+      - name: Commit 3D graph
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A profile-3d-contrib
           git commit -m "chore: update 3D contribution graph" || exit 0
           git push
+
+      - name: Profile summary cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
