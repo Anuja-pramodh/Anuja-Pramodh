@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320">
+  <foreignObject x="0" y="0" width="900" height="320">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="stage">
+      <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        .stage {
+          width: 900px; height: 320px; position: relative; overflow: hidden;
+          border-radius: 18px;
+          background: radial-gradient(ellipse at 70% 40%, #12233f 0%, #0d1117 65%);
+          font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif;
+          perspective: 900px;
+        }
+        /* perspective grid floor */
+        .floor {
+          position: absolute; left: -50%; bottom: -160px; width: 200%; height: 340px;
+          background-image:
+            linear-gradient(rgba(88,166,255,.35) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(88,166,255,.35) 1px, transparent 1px);
+          background-size: 44px 44px;
+          transform: rotateX(72deg);
+          animation: scroll 3s linear infinite;
+          -webkit-mask-image: linear-gradient(to top, #000 10%, transparent 90%);
+                  mask-image: linear-gradient(to top, #000 10%, transparent 90%);
+        }
+        @keyframes scroll { from { background-position: 0 0; } to { background-position: 0 44px; } }
+
+        /* twinkling particles */
+        .star { position: absolute; width: 3px; height: 3px; border-radius: 50%; background: #c9e4ff;
+                animation: twinkle 2.4s ease-in-out infinite; }
+        @keyframes twinkle { 0%,100% { opacity: .15; transform: scale(.6); } 50% { opacity: 1; transform: scale(1.3); } }
+
+        /* text block */
+        .text { position: absolute; left: 56px; top: 70px; transform-style: preserve-3d;
+                animation: float 6s ease-in-out infinite; }
+        @keyframes float { 0%,100% { transform: translateY(0) rotateY(8deg); } 50% { transform: translateY(-10px) rotateY(-4deg); } }
+        .hi { color: #8b949e; font-size: 20px; letter-spacing: 3px; text-transform: uppercase; }
+        .name {
+          font-size: 58px; font-weight: 800; line-height: 1.15; margin-top: 6px;
+          background: linear-gradient(90deg, #58a6ff, #3fb950, #a371f7, #58a6ff);
+          background-size: 300% 100%;
+          -webkit-background-clip: text; background-clip: text; color: transparent;
+          animation: shimmer 6s linear infinite;
+          filter: drop-shadow(0 4px 0 #1f6feb55) drop-shadow(0 8px 14px #3fb95033);
+        }
+        @keyframes shimmer { to { background-position: 300% 0; } }
+        .role { margin-top: 12px; color: #c9d1d9; font-size: 18px; }
+        .role b { color: #3fb950; }
+        .tags { margin-top: 18px; display: flex; gap: 10px; }
+        .tag { padding: 5px 12px; border-radius: 20px; font-size: 13px; color: #c9d1d9;
+               border: 1px solid #30363d; background: #161b22cc;
+               animation: pop 3s ease-in-out infinite; }
+        .tag:nth-child(2) { animation-delay: .4s; } .tag:nth-child(3) { animation-delay: .8s; } .tag:nth-child(4) { animation-delay: 1.2s; }
+        @keyframes pop { 0%,100% { transform: translateY(0); border-color: #30363d; } 50% { transform: translateY(-4px); border-color: #58a6ff; } }
+
+        /* 3D cube */
+        .scene { position: absolute; right: 150px; top: 80px; width: 140px; height: 140px; perspective: 700px; }
+        .cube { width: 100%; height: 100%; position: relative; transform-style: preserve-3d;
+                animation: spin 12s linear infinite; }
+        @keyframes spin { from { transform: rotateX(-22deg) rotateY(0deg); } to { transform: rotateX(-22deg) rotateY(360deg); } }
+        .face {
+          position: absolute; width: 140px; height: 140px; display: flex; align-items: center; justify-content: center;
+          font-size: 22px; font-weight: 700; color: #e6edf3; letter-spacing: 1px;
+          border: 2px solid rgba(88,166,255,.85); border-radius: 10px;
+          background: linear-gradient(135deg, rgba(31,111,235,.35), rgba(63,185,80,.22));
+          box-shadow: inset 0 0 30px rgba(88,166,255,.45), 0 0 22px rgba(88,166,255,.35);
+        }
+        .f1 { transform: rotateY(0deg)   translateZ(70px); }
+        .f2 { transform: rotateY(90deg)  translateZ(70px); }
+        .f3 { transform: rotateY(180deg) translateZ(70px); }
+        .f4 { transform: rotateY(270deg) translateZ(70px); }
+        .f5 { transform: rotateX(90deg)  translateZ(70px); }
+        .f6 { transform: rotateX(-90deg) translateZ(70px); }
+
+        /* orbit rings */
+        .ring { position: absolute; border-radius: 50%; border: 2px solid; transform-style: preserve-3d; }
+        .r1 { right: 80px; top: 30px; width: 280px; height: 280px; border-color: #3fb95088 transparent;
+              animation: orbit1 7s linear infinite; }
+        .r2 { right: 105px; top: 55px; width: 230px; height: 230px; border-color: #a371f788 transparent;
+              animation: orbit2 9s linear infinite; }
+        @keyframes orbit1 { from { transform: rotateX(70deg) rotateZ(0); } to { transform: rotateX(70deg) rotateZ(360deg); } }
+        @keyframes orbit2 { from { transform: rotateY(70deg) rotateZ(0); } to { transform: rotateY(70deg) rotateZ(-360deg); } }
+        .glow { position: absolute; right: 130px; top: 70px; width: 180px; height: 180px; border-radius: 50%;
+                background: radial-gradient(circle, #1f6feb55, transparent 70%);
+                animation: pulse 3s ease-in-out infinite; }
+        @keyframes pulse { 0%,100% { transform: scale(.9); opacity: .6; } 50% { transform: scale(1.15); opacity: 1; } }
+      </style>
+
+      <div class="floor"></div>
+
+      <span class="star" style="left:40px;top:30px"></span>
+      <span class="star" style="left:300px;top:22px;animation-delay:.6s"></span>
+      <span class="star" style="left:480px;top:60px;animation-delay:1.2s"></span>
+      <span class="star" style="left:820px;top:28px;animation-delay:.3s"></span>
+      <span class="star" style="left:600px;top:250px;animation-delay:1.8s"></span>
+      <span class="star" style="left:860px;top:180px;animation-delay:.9s"></span>
+      <span class="star" style="left:420px;top:150px;animation-delay:1.5s"></span>
+      <span class="star" style="left:200px;top:275px;animation-delay:2.1s"></span>
+
+      <div class="text">
+        <div class="hi">Hello, World · I'm</div>
+        <div class="name">Anuja Pramodh</div>
+        <div class="role">IT Student @ <b>CINEC Campus</b> · Sri Lanka 🇱🇰</div>
+        <div class="tags">
+          <span class="tag">☕ Java</span>
+          <span class="tag">🌱 Spring Boot</span>
+          <span class="tag">⚛️ React</span>
+          <span class="tag">☁️ DevOps</span>
+        </div>
+      </div>
+
+      <div class="glow"></div>
+      <div class="ring r1"></div>
+      <div class="ring r2"></div>
+      <div class="scene">
+        <div class="cube">
+          <div class="face f1">JAVA</div>
+          <div class="face f2">REACT</div>
+          <div class="face f3">SPRING</div>
+          <div class="face f4">C++</div>
+          <div class="face f5">GIT</div>
+          <div class="face f6">PY</div>
+        </div>
+      </div>
+    </div>
+  </foreignObject>
+</svg>

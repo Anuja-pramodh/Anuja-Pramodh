@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,100:3fb950&height=120&section=header&text=&fontSize=0" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:58a6ff,50:a371f7,100:3fb950&height=140&section=header&animation=twinkling" width="100%" />
 
-## 👋 Hi, I'm Anuja Pramodh
+<img src="./assets/hero-3d.svg" width="100%" alt="Anuja Pramodh — animated 3D banner" />
 
-**IT Student · CINEC Campus · Sri Lanka**
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=Full-stack+developer+in+the+making+%F0%9F%9A%80;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+React;Exploring+DevOps+%26+Cloud+%E2%98%81%EF%B8%8F;Call+me+Anu+%F0%9F%91%8B" alt="Typing SVG" /></a>
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Anuja-Pramodh&label=Profile%20views&color=58a6ff&style=flat)](https://github.com/Anuja-Pramodh)
 &nbsp;
@@ -29,17 +29,15 @@ I'm an enthusiastic IT student passionate about technology, innovation, and buil
 
 ## 🛠️ Tech Stack
 
-**Languages**
-![HTML](https://skillicons.dev/icons?i=html,css,c,cpp,java,python)
+<div align="center">
 
-**Frontend**
-![Frontend](https://skillicons.dev/icons?i=react,js)
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,c,cpp,java,python&perline=6" />
 
-**Backend**
-![Backend](https://skillicons.dev/icons?i=spring)
+**Frontend** &nbsp;·&nbsp; **Backend** &nbsp;·&nbsp; **Tools & DevOps**<br/>
+<img src="https://skillicons.dev/icons?i=react,js,spring,git,github,vscode,eclipse&perline=7" />
 
-**Tools & DevOps**
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,eclipse)
+</div>
 
 ---
 
@@ -51,6 +49,12 @@ I'm an enthusiastic IT student passionate about technology, innovation, and buil
 - [ ] Complete a DevOps or cloud fundamentals certification
 
 ---
+
+## 🧊 3D Contributions
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
+</div>
 
 ## 📊 GitHub Stats
 
@@ -71,8 +75,11 @@ I'm an enthusiastic IT student passionate about technology, innovation, and buil
 
 ## 📫 Let's Connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-Anuja--Pramodh-181717?style=flat&logo=github)](https://github.com/Anuja-Pramodh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/YOUR_HANDLE)
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3fb950,100:58a6ff&height=80&section=footer" />
+[![GitHub](https://img.shields.io/badge/GitHub-Anuja--Pramodh-181717?style=for-the-badge&logo=github)](https://github.com/Anuja-Pramodh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/YOUR_HANDLE)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3fb950,50:a371f7,100:58a6ff&height=100&section=footer&animation=twinkling" width="100%" />
+
 </div>
